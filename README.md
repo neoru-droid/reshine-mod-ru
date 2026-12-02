@@ -1,3 +1,37 @@
+<!-- NEORU_EN_START -->
+[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/reshine/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/01243865-3899-432b-a787-d2d7b1a0ac80)
+
+# Reshine - Mod Menu & Cheat Engine Table (.CT)
+
+Restorer's Index mod menu (16 options), 7-script Cheat Engine .CT table, and unlocked save for the full Vintage Classics catalog.
+
+Interface: RU (EN update planned)
+
+## Features
+
+- 1-click disassembly, cleaning, assembly, and electrolysis, instant fastener removal, and full catalog unlock
+- 2x/3x tool radius, dirt highlighter, instant sway-free camera, 1.5x/2x pace, lighting presets, and summon cat
+- Reshine_RU_v1.0.CT table (7 scripts) and save file with the entire Vintage Classics catalog unlocked
+
+## Install
+
+1. Download the latest archive from Releases or Boosty and extract the full folder.
+2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+
+VirusTotal: [3/67](https://www.virustotal.com/gui/file/9cd5b02f769b3fc3d101ab83d25c5e4fed1b9cc63299c150db779b36d7d41f71) (`Reshine-Trainer-RU-v1.0.zip`)
+
+## Links
+
+- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/reshine/)
+- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/01243865-3899-432b-a787-d2d7b1a0ac80)
+- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
+- [All games catalog](https://neoru-droid.github.io/en/)
+<!-- NEORU_EN_END -->
+
+---
+
+<a id="ru"></a>
+
 # Reshine - Картотека реставратора, таблица .CT и сохранение (v1.0)
 
 **[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/reshine/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/01243865-3899-432b-a787-d2d7b1a0ac80)**
