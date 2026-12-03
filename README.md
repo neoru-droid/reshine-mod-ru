@@ -16,14 +16,14 @@ Interface: RU (EN update planned)
 ## Install
 
 1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+2. On Windows extract and use `winhttp.dll` (0 `.exe`); on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
-VirusTotal: [3/67](https://www.virustotal.com/gui/file/9cd5b02f769b3fc3d101ab83d25c5e4fed1b9cc63299c150db779b36d7d41f71) (`Reshine-Trainer-RU-v1.0.zip`)
+VirusTotal: [0/66](https://www.virustotal.com/gui/file/1b53bbd5177757c83a2cc22d516d96f48650083be810c0f669e96b3bc4c270ed) (`Reshine-ModMenu-RU-v1.1.zip`)
 
 ## Links
 
 - [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/reshine/)
-- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/01243865-3899-432b-a787-d2d7b1a0ac80)
+- [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/01243865-3899-432b-a787-d2d7b1a0ac80)
 - [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
@@ -47,7 +47,7 @@ VirusTotal: [3/67](https://www.virustotal.com/gui/file/9cd5b02f769b3fc3d101ab83d
 
 ## Установка
 
-1. **Windows:** распакуйте `Reshine-Trainer-RU-v1.0.zip` и запустите `Reshine-Trainer-Setup.exe` -> **«Установить мод-меню»**.
+1. **Windows:** распакуйте `Reshine-Trainer-RU-v1.0.zip` и запустите `winhttp.dll (0 .exe)` -> **«Установить мод-меню»**.
 2. **Steam Deck / Linux (Proton):** выполните `sh install-steamdeck.sh`.
 3. В игре открывайте «Картотеку реставратора» клавишей `F1`, `F2` или `L3 + R3` на геймпаде.
 4. **Удаление:** запустите установщик и нажмите **«Удалить мод-меню»** (или `sh install-steamdeck.sh --uninstall`).
