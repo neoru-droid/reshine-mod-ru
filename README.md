@@ -1,9 +1,13 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/reshine/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/01243865-3899-432b-a787-d2d7b1a0ac80)
+[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.github.io/games/reshine/)
 
 # Reshine - Mod Menu & Cheat Engine Table (.CT)
 
 Restorer's Index mod menu (16 options), 7-script Cheat Engine .CT table, and unlocked save for the full Vintage Classics catalog.
+
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/games/reshine/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/reshine-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/01243865-3899-432b-a787-d2d7b1a0ac80)
 
 Interface: RU (EN update planned)
 
@@ -15,16 +19,15 @@ Interface: RU (EN update planned)
 
 ## Install
 
-1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows extract and use `winhttp.dll` (0 `.exe`); on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+1. Download the latest archive from the Showcase page (or the GitHub Releases mirror) and extract the full folder.
+2. On Windows extract and use `winhttp.dll`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
 VirusTotal: [0/66](https://www.virustotal.com/gui/file/1b53bbd5177757c83a2cc22d516d96f48650083be810c0f669e96b3bc4c270ed) (`Reshine-ModMenu-RU-v1.1.zip`)
 
 ## Links
 
-- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/reshine/)
+- [Showcase (demo & screenshots)](https://neoru-droid.github.io/games/reshine/)
 - [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/01243865-3899-432b-a787-d2d7b1a0ac80)
-- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
 
@@ -34,20 +37,23 @@ VirusTotal: [0/66](https://www.virustotal.com/gui/file/1b53bbd5177757c83a2cc22d5
 
 # Reshine - Картотека реставратора, таблица .CT и сохранение (v1.0)
 
-**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/reshine/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/01243865-3899-432b-a787-d2d7b1a0ac80)**
-
 Мгновенная разборка, очистка и сборка предметов, завершение электролиза, открытие всего каталога, подсветка грязи, усиление инструмента, мгновенная камера и атмосфера чердака для **Reshine** (`build 5173`, Windows и Steam Deck).
 
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/reshine/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/reshine-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/01243865-3899-432b-a787-d2d7b1a0ac80) · [Telegram @neoru_droid](https://t.me/neoru_droid)
+
 ## Скачать
-- **[Внутриигровая «Картотека реставратора» на GitHub Releases](https://github.com/neoru-droid/reshine-mod-ru/releases)** · **[Boosty](https://boosty.to/cd_tixo/posts/01243865-3899-432b-a787-d2d7b1a0ac80)**
-- **[Таблица .CT и сохранение на GitHub Releases](https://github.com/neoru-droid/reshine-mod-ru/releases)**
-- **[Страница игры в каталоге](https://neoru-droid.github.io/games/reshine/)**
+
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/reshine/)**
+- Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/reshine-mod-ru/releases/latest)
+- Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/01243865-3899-432b-a787-d2d7b1a0ac80) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ![Reshine - Картотека реставратора](docs/screenshots/cover_wide.png)
 
 ## Установка
 
-1. **Windows:** распакуйте `Reshine-Trainer-RU-v1.0.zip` и запустите `winhttp.dll (0 .exe)` -> **«Установить мод-меню»**.
+1. **Windows:** распакуйте `Reshine-Trainer-RU-v1.0.zip` и запустите `winhttp.dll` -> **«Установить мод-меню»**.
 2. **Steam Deck / Linux (Proton):** выполните `sh install-steamdeck.sh`.
 3. В игре открывайте «Картотеку реставратора» клавишей `F1`, `F2` или `L3 + R3` на геймпаде.
 4. **Удаление:** запустите установщик и нажмите **«Удалить мод-меню»** (или `sh install-steamdeck.sh --uninstall`).
