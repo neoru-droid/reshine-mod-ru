@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/reshine/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/01243865-3899-432b-a787-d2d7b1a0ac80)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/reshine/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/01243865-3899-432b-a787-d2d7b1a0ac80)
 
 # Reshine - Mod Menu & Cheat Engine Table (.CT)
 
@@ -30,7 +30,7 @@ VirusTotal: [0/66](https://www.virustotal.com/gui/file/1b53bbd5177757c83a2cc22d5
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # Reshine - Картотека реставратора, таблица .CT и сохранение (v1.0)
 
@@ -39,7 +39,7 @@ VirusTotal: [0/66](https://www.virustotal.com/gui/file/1b53bbd5177757c83a2cc22d5
 Мгновенная разборка, очистка и сборка предметов, завершение электролиза, открытие всего каталога, подсветка грязи, усиление инструмента, мгновенная камера и атмосфера чердака для **Reshine** (`build 5173`, Windows и Steam Deck).
 
 ## Скачать
-- **[Внутриигровая «Картотека реставратора» на Boosty](https://boosty.to/cd_tixo/posts/01243865-3899-432b-a787-d2d7b1a0ac80)** (ранний доступ 7 дней: подписка `120 ₽/мес` на все релизы или разовый пост `150 ₽`, откроется всем **4 декабря 2026**)
+- **[Внутриигровая «Картотека реставратора» на GitHub Releases](https://github.com/neoru-droid/reshine-mod-ru/releases)** · **[Boosty](https://boosty.to/cd_tixo/posts/01243865-3899-432b-a787-d2d7b1a0ac80)**
 - **[Таблица .CT и сохранение на GitHub Releases](https://github.com/neoru-droid/reshine-mod-ru/releases)**
 - **[Страница игры в каталоге](https://neoru-droid.github.io/games/reshine/)**
 
@@ -94,7 +94,7 @@ VirusTotal: [0/66](https://www.virustotal.com/gui/file/1b53bbd5177757c83a2cc22d5
 
 Заметили баг после патча игры - пишите в [Issues](https://github.com/neoru-droid/reshine-mod-ru/issues).
 
-Предложить свою игру в очередь (`350 ₽`) или заказать разбор вне очереди (`750 ₽`) можно на [Boosty](https://boosty.to/cd_tixo) (подписка `120 ₽/мес` на все релизы или разовый пост `150 ₽`).
+Все сборки открыты. Поддержать разработку и предложить одиночную игру можно добровольно на [Boosty](https://boosty.to/cd_tixo).
 
 Все проекты автора: [каталог на сайте](https://neoru-droid.github.io/) · [каталог на Boosty](https://boosty.to/cd_tixo/posts/2a55d7e9-0f53-4d93-9f66-280981158dec) · [Telegram (@neoru_droid)](https://t.me/neoru_droid)
 
